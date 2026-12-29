@@ -1254,3 +1254,7 @@ ConnectionResetError: [WinError 10054] An existing connection was forcibly close
 2026-12-28 23:09:04,370 [INFO] nvidia_pipeline: Inserted live snapshot @ 2026-12-28 23:09:03 price=141.85000610351562
 2026-12-28 23:09:04,611 [INFO] nvidia_pipeline: Refreshed daily history: 500 rows
 2026-12-28 23:09:04,665 [INFO] nvidia_pipeline: Feature tables rebuilt: intraday=2694 rows, daily=607 rows
+2026-12-29 20:34:57,882 [WARNING] yfinance: Crumb fetch rate-limited (HTTP 429), continuing without crumb
+2026-12-29 20:34:58,476 [INFO] nvidia_pipeline: Inserted live snapshot @ 2026-12-29 20:34:57 price=140.02499389648438
+2026-12-29 20:34:58,641 [INFO] nvidia_pipeline: Refreshed daily history: 501 rows
+2026-12-29 20:34:58,683 [INFO] nvidia_pipeline: Feature tables rebuilt: intraday=2695 rows, daily=608 rows
