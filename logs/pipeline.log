@@ -1270,3 +1270,6 @@ ConnectionResetError: [WinError 10054] An existing connection was forcibly close
 2026-12-31 20:21:31,000 [INFO] nvidia_pipeline: Inserted live snapshot @ 2026-12-31 20:21:30 price=135.02000427246094
 2026-12-31 20:21:31,147 [INFO] nvidia_pipeline: Refreshed daily history: 502 rows
 2026-12-31 20:21:31,199 [INFO] nvidia_pipeline: Feature tables rebuilt: intraday=2699 rows, daily=610 rows
+2027-01-01 01:29:44,254 [INFO] nvidia_pipeline: Inserted live snapshot @ 2027-01-01 01:29:43 price=134.85
+2027-01-01 01:29:44,395 [INFO] nvidia_pipeline: Refreshed daily history: 501 rows
+2027-01-01 01:29:44,431 [INFO] nvidia_pipeline: Feature tables rebuilt: intraday=2700 rows, daily=609 rows
